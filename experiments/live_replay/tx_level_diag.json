@@ -1,0 +1,274 @@
+{
+ "Harvest Finance (2020)": {
+  "features": {
+   "calls": 1425,
+   "unique_contracts": 70,
+   "depth": 15,
+   "reentrant_calls": 3,
+   "gas_used": 9895111
+  },
+  "percentile": {
+   "calls": 100.0,
+   "unique_contracts": 99.99442710655373,
+   "depth": 99.98885421310744,
+   "reentrant_calls": 99.84953187695051,
+   "gas_used": 100.0
+  },
+  "bg_txs": 17944
+ },
+ "Pickle Finance (2020)": {
+  "features": {
+   "calls": 712,
+   "unique_contracts": 21,
+   "depth": 12,
+   "reentrant_calls": 0,
+   "gas_used": 6387973
+  },
+  "percentile": {
+   "calls": 100.0,
+   "unique_contracts": 99.46349557522124,
+   "depth": 99.92256637168141,
+   "reentrant_calls": 0.0,
+   "gas_used": 100.0
+  },
+  "bg_txs": 18080
+ },
+ "Yearn YDai (2021)": {
+  "features": {
+   "calls": 1188,
+   "unique_contracts": 50,
+   "depth": 17,
+   "reentrant_calls": 9,
+   "gas_used": 8788016
+  },
+  "percentile": {
+   "calls": 100.0,
+   "unique_contracts": 99.96038034865293,
+   "depth": 99.99434004980756,
+   "reentrant_calls": 100.0,
+   "gas_used": 100.0
+  },
+  "bg_txs": 17668
+ },
+ "Poly Network (2021)": {
+  "features": {
+   "calls": 18,
+   "unique_contracts": 4,
+   "depth": 2,
+   "reentrant_calls": 0,
+   "gas_used": 139119
+  },
+  "percentile": {
+   "calls": 96.34529977794226,
+   "unique_contracts": 79.57531458179126,
+   "depth": 69.02757216876388,
+   "reentrant_calls": 0.0,
+   "gas_used": 84.76128793486306
+  },
+  "bg_txs": 21616
+ },
+ "Cream Finance (2021)": {
+  "features": {
+   "calls": 158,
+   "unique_contracts": 19,
+   "depth": 13,
+   "reentrant_calls": 6,
+   "gas_used": 1531409
+  },
+  "percentile": {
+   "calls": 99.93306186199587,
+   "unique_contracts": 99.77129469515256,
+   "depth": 99.94979639649691,
+   "reentrant_calls": 99.91632732749484,
+   "gas_used": 99.91074914932783
+  },
+  "bg_txs": 17927
+ },
+ "DAO Maker (2021)": {
+  "features": {
+   "calls": 2,
+   "unique_contracts": 2,
+   "depth": 2,
+   "reentrant_calls": 0,
+   "gas_used": 77406
+  },
+  "percentile": {
+   "calls": 61.99853676380929,
+   "unique_contracts": 62.02902085111572,
+   "depth": 61.99853676380929,
+   "reentrant_calls": 0.0,
+   "gas_used": 59.98049018412389
+  },
+  "bg_txs": 16402
+ },
+ "MonoX Finance (2021)": {
+  "features": {
+   "calls": 980,
+   "unique_contracts": 17,
+   "depth": 9,
+   "reentrant_calls": 3,
+   "gas_used": 4684892
+  },
+  "percentile": {
+   "calls": 100.0,
+   "unique_contracts": 99.69452423289108,
+   "depth": 99.59421875712397,
+   "reentrant_calls": 99.334336388091,
+   "gas_used": 99.9954406601924
+  },
+  "bg_txs": 21933
+ },
+ "Visor Finance (2021)": {
+  "features": {
+   "calls": 15,
+   "unique_contracts": 4,
+   "depth": 5,
+   "reentrant_calls": 5,
+   "gas_used": 190098
+  },
+  "percentile": {
+   "calls": 93.9790037052285,
+   "unique_contracts": 80.11527377521614,
+   "depth": 93.23795800741046,
+   "reentrant_calls": 99.65520790448744,
+   "gas_used": 89.11074516261836
+  },
+  "bg_txs": 19432
+ },
+ "Bacon Protocol (2022)": {
+  "features": {
+   "calls": 2,
+   "unique_contracts": 2,
+   "depth": 2,
+   "reentrant_calls": 0,
+   "gas_used": 1400371
+  },
+  "percentile": {
+   "calls": 64.23260137097711,
+   "unique_contracts": 64.23260137097711,
+   "depth": 64.23260137097711,
+   "reentrant_calls": 0.0,
+   "gas_used": 99.73858487277798
+  },
+  "bg_txs": 17214
+ },
+ "Ronin Network (2022)": {
+  "features": {
+   "calls": 24,
+   "unique_contracts": 7,
+   "depth": 5,
+   "reentrant_calls": 1,
+   "gas_used": 198990
+  },
+  "percentile": {
+   "calls": 97.96596515960125,
+   "unique_contracts": 91.38052562682509,
+   "depth": 89.5277414157688,
+   "reentrant_calls": 93.97845131406706,
+   "gas_used": 90.8619474373175
+  },
+  "bg_txs": 19862
+ },
+ "Revest Finance (2022)": {
+  "features": {
+   "calls": 105,
+   "unique_contracts": 10,
+   "depth": 9,
+   "reentrant_calls": 7,
+   "gas_used": 850100
+  },
+  "percentile": {
+   "calls": 99.83034415899176,
+   "unique_contracts": 97.59452253999031,
+   "depth": 99.54556471158507,
+   "reentrant_calls": 99.67280659234125,
+   "gas_used": 99.40014541929229
+  },
+  "bg_txs": 16504
+ },
+ "Rari Capital/Fei Protocol (2022)": {
+  "features": {
+   "calls": 3688,
+   "unique_contracts": 37,
+   "depth": 18,
+   "reentrant_calls": 7,
+   "gas_used": 9298375
+  },
+  "percentile": {
+   "calls": 99.99389834645189,
+   "unique_contracts": 99.96339007871133,
+   "depth": 99.99389834645189,
+   "reentrant_calls": 99.6339007871133,
+   "gas_used": 99.99389834645189
+  },
+  "bg_txs": 16389
+ },
+ "Omni NFT (2022)": {
+  "features": {
+   "calls": 1129,
+   "unique_contracts": 48,
+   "depth": 31,
+   "reentrant_calls": 250,
+   "gas_used": 14055136
+  },
+  "percentile": {
+   "calls": 99.98879551820728,
+   "unique_contracts": 99.98319327731092,
+   "depth": 99.99439775910363,
+   "reentrant_calls": 99.99439775910363,
+   "gas_used": 100.0
+  },
+  "bg_txs": 17850
+ },
+ "MEVBOT (2022)": {
+  "features": {
+   "calls": 8,
+   "unique_contracts": 6,
+   "depth": 6,
+   "reentrant_calls": 1,
+   "gas_used": 136370
+  },
+  "percentile": {
+   "calls": 78.51269649334945,
+   "unique_contracts": 87.34582829504232,
+   "depth": 95.82224909310762,
+   "reentrant_calls": 91.89238210399033,
+   "gas_used": 77.61185006045949
+  },
+  "bg_txs": 16540
+ },
+ "Templedao (2022)": {
+  "features": {
+   "calls": 7,
+   "unique_contracts": 4,
+   "depth": 3,
+   "reentrant_calls": 0,
+   "gas_used": 173509
+  },
+  "percentile": {
+   "calls": 83.95772687001646,
+   "unique_contracts": 80.91380837868624,
+   "depth": 80.31261865586634,
+   "reentrant_calls": 0.0,
+   "gas_used": 85.69168459688647
+  },
+  "bg_txs": 15802
+ },
+ "EulerFinance (2023)": {
+  "features": {
+   "calls": 151,
+   "unique_contracts": 28,
+   "depth": 12,
+   "reentrant_calls": 7,
+   "gas_used": 1949994
+  },
+  "percentile": {
+   "calls": 99.81395348837209,
+   "unique_contracts": 99.73524150268337,
+   "depth": 99.6350626118068,
+   "reentrant_calls": 99.77817531305904,
+   "gas_used": 99.70661896243291
+  },
+  "bg_txs": 13975
+ }
+}

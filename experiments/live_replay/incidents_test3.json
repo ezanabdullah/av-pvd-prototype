@@ -1,0 +1,162 @@
+[
+ {
+  "name": "Indexed Finance (2021) (2021)",
+  "date": "20211015",
+  "tx": "0x44aad3b853866468161735496a5d9cc961ce5aa872924c5d78673076b1cd95aa",
+  "block": 13417949,
+  "loss": "$16M",
+  "split": "test3"
+ },
+ {
+  "name": "DODO (2021) (2021)",
+  "date": "20210308",
+  "tx": "0x395675b56370a9f5fe8b32badfa80043f5291443bd6c8273900476880fb5221e",
+  "block": 12000165,
+  "loss": "$700,000",
+  "split": "test3"
+ },
+ {
+  "name": "Paid Network (2021) (2021)",
+  "date": "20210305",
+  "tx": "0x4bb10927ea7afc2336033574b74ebd6f73ef35ac0db1bb96229627c9d77555a0",
+  "block": 11979840,
+  "loss": "$3 million",
+  "split": "test3"
+ },
+ {
+  "name": "Rubic (2022) (2022)",
+  "date": "20221225",
+  "tx": "0x9a97d85642f956ad7a6b852cf7bed6f9669e2c2815f3279855acf7f1328e7d46",
+  "block": 16260581,
+  "loss": "$1.5M",
+  "split": "test3"
+ },
+ {
+  "name": "DFXFinance (2022) (2022)",
+  "date": "20221110",
+  "tx": "0x6bfd9e286e37061ed279e4f139fbc03c8bd707a2cdd15f7260549052cbba79b7",
+  "block": 15941704,
+  "loss": "$4M",
+  "split": "test3"
+ },
+ {
+  "name": "MEV_0ad8 (2022) (2022)",
+  "date": "20221108",
+  "tx": "0x674f74b30a3d7bdf15fa60a7c29d96a402ea894a055f624164a8009df98386a0",
+  "block": 15926097,
+  "loss": "$282k",
+  "split": "test3"
+ },
+ {
+  "name": "Team Finance (2022) (2022)",
+  "date": "20221027",
+  "tx": "0xb2e3ea72d353da43a2ac9a8f1670fd16463ab370e563b9b5b26119b2601277ce",
+  "block": 15838225,
+  "loss": "Multiple Tokens ~$15.8M US$",
+  "split": "test3"
+ },
+ {
+  "name": "Harmony's Horizon Bridge (2022) (2022)",
+  "date": "20220624",
+  "tx": "0x27981c7289c372e601c9475e5b5466310be18ed10b59d1ac840145f6e7804c97",
+  "block": 15012646,
+  "loss": "$100 million",
+  "split": "test3"
+ },
+ {
+  "name": "Auctus (2022) (2022)",
+  "date": "20220326",
+  "tx": "0x2e7d7e7a6eb157b98974c8687fbd848d0158d37edc1302ea08ee5ddb376befea",
+  "block": 14460636,
+  "loss": "$726 k",
+  "split": "test3"
+ },
+ {
+  "name": "Li.Fi (2022) (2022)",
+  "date": "20220320",
+  "tx": "0x4b4143cbe7f5475029cf23d6dcbb56856366d91794426f2e33819b9b1aac4e96",
+  "block": 14420687,
+  "loss": "$570K",
+  "split": "test3"
+ },
+ {
+  "name": "BuildFinance (2022) (2022)",
+  "date": "20220214",
+  "tx": "0x544e5849b71b98393f41d641683586d0b519c46a2eeac9bcb351917f40258a85",
+  "block": 14182038,
+  "loss": "$470k",
+  "split": "test3"
+ },
+ {
+  "name": "Qubit Finance (2022) (2022)",
+  "date": "20220128",
+  "tx": "0xac7292e7d0ec8ebe1c94203d190874b2aab30592327b6cc875d00f18de6f3133",
+  "block": 14090170,
+  "loss": "$80 million",
+  "split": "test3"
+ },
+ {
+  "name": "bZxProtocol (2023) (2023)",
+  "date": "20231202",
+  "tx": "0x0fc5c0d41e5506fdb9434fab4815a4ff671afc834e47a533b3bed7182ece73b0",
+  "block": 18695729,
+  "loss": "~$208k",
+  "split": "test3"
+ },
+ {
+  "name": "WiseLending (2023) (2023)",
+  "date": "20231013",
+  "tx": "0x7ac4a98599596adbf12fffa2bd23e2a2d2ac7e8989b6ea043fcc412a29126555",
+  "block": 18342121,
+  "loss": "~$260K",
+  "split": "test3"
+ },
+ {
+  "name": "EarningFram (2023) (2023)",
+  "date": "20230809",
+  "tx": "0x6e6e556a5685980317cb2afdb628ed4a845b3cbd1c98bdaffd0561cb2c4790fa",
+  "block": 17875886,
+  "loss": "~$286k",
+  "split": "test3"
+ },
+ {
+  "name": "EFVault (2023) (2023)",
+  "date": "20230224",
+  "tx": "0x1fe5a53405d00ce2f3e15b214c7486c69cbc5bf165cf9596e86f797f62e81914",
+  "block": 16696240,
+  "loss": "~$5.1M",
+  "split": "test3"
+ },
+ {
+  "name": "Dexible (2023) (2023)",
+  "date": "20230217",
+  "tx": "0x138daa4cbeaa3db42eefcec26e234fc2c89a4aa17d6b1870fc460b2856fd11a6",
+  "block": 16646023,
+  "loss": "~$1.5M",
+  "split": "test3"
+ },
+ {
+  "name": "Orion Protocol (2023) (2023)",
+  "date": "20230203",
+  "tx": "0xa6f63fcb6bec8818864d96a5b1bb19e8bd85ee37b2cc916412e720988440b2aa",
+  "block": 16542148,
+  "loss": "$3M",
+  "split": "test3"
+ },
+ {
+  "name": "MorphoBlue (2024) (2024)",
+  "date": "20241013",
+  "tx": "0x256979ae169abb7fbbbbc14188742f4b9debf48b48ad5b5207cadcc99ccb493b",
+  "block": 20956052,
+  "loss": "$230,000",
+  "split": "test3"
+ },
+ {
+  "name": "Unverified (2025) (2025)",
+  "date": "20250705",
+  "tx": "0xa57ec56af91ec70517ca71ca50101958d9c2ec9fdb61edcf35a9081c375725c2",
+  "block": 22855569,
+  "loss": "~ $285.7K",
+  "split": "test3"
+ }
+]

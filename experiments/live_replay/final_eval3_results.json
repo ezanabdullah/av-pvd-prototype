@@ -1,0 +1,578 @@
+{
+ "v2_structure+freshness+flow": {
+  "tau": {
+   "0.01": 16.177241882042697,
+   "0.02": 13.779389164097202,
+   "0.05": 10.339091130462391
+  },
+  "per_incident": {
+   "Indexed Finance (2021) (2021)": {
+    "rank": 1,
+    "det@0.01": true,
+    "det@0.02": true,
+    "det@0.05": true,
+    "fp@0.01": 0,
+    "fp@0.02": 0,
+    "fp@0.05": 3,
+    "bg": 80
+   },
+   "DODO (2021) (2021)": {
+    "rank": 17,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 1,
+    "fp@0.05": 3,
+    "bg": 78
+   },
+   "Paid Network (2021) (2021)": {
+    "rank": 80,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 0,
+    "fp@0.05": 1,
+    "bg": 79
+   },
+   "Rubic (2022) (2022)": {
+    "rank": 1,
+    "det@0.01": true,
+    "det@0.02": true,
+    "det@0.05": true,
+    "fp@0.01": 1,
+    "fp@0.02": 1,
+    "fp@0.05": 4,
+    "bg": 80
+   },
+   "DFXFinance (2022) (2022)": {
+    "rank": 2,
+    "det@0.01": true,
+    "det@0.02": true,
+    "det@0.05": true,
+    "fp@0.01": 3,
+    "fp@0.02": 3,
+    "fp@0.05": 5,
+    "bg": 80
+   },
+   "MEV_0ad8 (2022) (2022)": {
+    "rank": 3,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 0,
+    "fp@0.05": 1,
+    "bg": 80
+   },
+   "Team Finance (2022) (2022)": {
+    "rank": 16,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 0,
+    "fp@0.05": 7,
+    "bg": 80
+   },
+   "Harmony's Horizon Bridge (2022) (2022)": {
+    "rank": 78,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 1,
+    "fp@0.02": 1,
+    "fp@0.05": 4,
+    "bg": 77
+   },
+   "Auctus (2022) (2022)": {
+    "rank": 1,
+    "det@0.01": true,
+    "det@0.02": true,
+    "det@0.05": true,
+    "fp@0.01": 0,
+    "fp@0.02": 0,
+    "fp@0.05": 6,
+    "bg": 76
+   },
+   "Li.Fi (2022) (2022)": {
+    "rank": 66,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 1,
+    "fp@0.05": 4,
+    "bg": 77
+   },
+   "BuildFinance (2022) (2022)": {
+    "rank": 60,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 2,
+    "fp@0.05": 4,
+    "bg": 79
+   },
+   "Qubit Finance (2022) (2022)": {
+    "rank": 29,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 2,
+    "fp@0.02": 4,
+    "fp@0.05": 5,
+    "bg": 79
+   },
+   "bZxProtocol (2023) (2023)": {
+    "rank": 20,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 2,
+    "fp@0.02": 3,
+    "fp@0.05": 11,
+    "bg": 80
+   },
+   "WiseLending (2023) (2023)": {
+    "rank": 81,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 1,
+    "fp@0.02": 1,
+    "fp@0.05": 1,
+    "bg": 80
+   },
+   "EarningFram (2023) (2023)": {
+    "rank": 13,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 4,
+    "fp@0.02": 4,
+    "fp@0.05": 6,
+    "bg": 80
+   },
+   "EFVault (2023) (2023)": {
+    "rank": 76,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 1,
+    "fp@0.02": 2,
+    "fp@0.05": 4,
+    "bg": 80
+   },
+   "Dexible (2023) (2023)": {
+    "rank": 4,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 1,
+    "fp@0.05": 2,
+    "bg": 80
+   },
+   "Orion Protocol (2023) (2023)": {
+    "rank": 52,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 1,
+    "fp@0.02": 2,
+    "fp@0.05": 4,
+    "bg": 80
+   },
+   "MorphoBlue (2024) (2024)": {
+    "rank": 81,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 1,
+    "fp@0.02": 1,
+    "fp@0.05": 3,
+    "bg": 80
+   },
+   "Unverified (2025) (2025)": {
+    "rank": 81,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 2,
+    "fp@0.02": 3,
+    "fp@0.05": 10,
+    "bg": 80
+   }
+  },
+  "summary": {
+   "0.01": {
+    "detected": 4,
+    "of": 20,
+    "ci95": [
+     0.08,
+     0.42
+    ],
+    "fp_block_rate": 0.011987381703470032
+   },
+   "0.02": {
+    "detected": 4,
+    "of": 20,
+    "ci95": [
+     0.08,
+     0.42
+    ],
+    "fp_block_rate": 0.01892744479495268
+   },
+   "0.05": {
+    "detected": 4,
+    "of": 20,
+    "ci95": [
+     0.08,
+     0.42
+    ],
+    "fp_block_rate": 0.0555205047318612
+   }
+  }
+ },
+ "v1_structure+freshness": {
+  "tau": {
+   "0.01": 16.77734735975699,
+   "0.02": 15.195886031011263,
+   "0.05": 11.452242372036457
+  },
+  "per_incident": {
+   "Indexed Finance (2021) (2021)": {
+    "rank": 1,
+    "det@0.01": false,
+    "det@0.02": true,
+    "det@0.05": true,
+    "fp@0.01": 0,
+    "fp@0.02": 0,
+    "fp@0.05": 3,
+    "bg": 80
+   },
+   "DODO (2021) (2021)": {
+    "rank": 16,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 0,
+    "fp@0.05": 0,
+    "bg": 78
+   },
+   "Paid Network (2021) (2021)": {
+    "rank": 79,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 0,
+    "fp@0.05": 0,
+    "bg": 79
+   },
+   "Rubic (2022) (2022)": {
+    "rank": 1,
+    "det@0.01": true,
+    "det@0.02": true,
+    "det@0.05": true,
+    "fp@0.01": 1,
+    "fp@0.02": 2,
+    "fp@0.05": 5,
+    "bg": 80
+   },
+   "DFXFinance (2022) (2022)": {
+    "rank": 7,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 1,
+    "fp@0.02": 5,
+    "fp@0.05": 5,
+    "bg": 80
+   },
+   "MEV_0ad8 (2022) (2022)": {
+    "rank": 12,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 1,
+    "fp@0.05": 2,
+    "bg": 80
+   },
+   "Team Finance (2022) (2022)": {
+    "rank": 2,
+    "det@0.01": false,
+    "det@0.02": true,
+    "det@0.05": true,
+    "fp@0.01": 0,
+    "fp@0.02": 1,
+    "fp@0.05": 3,
+    "bg": 80
+   },
+   "Harmony's Horizon Bridge (2022) (2022)": {
+    "rank": 78,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 2,
+    "fp@0.05": 6,
+    "bg": 77
+   },
+   "Auctus (2022) (2022)": {
+    "rank": 1,
+    "det@0.01": true,
+    "det@0.02": true,
+    "det@0.05": true,
+    "fp@0.01": 0,
+    "fp@0.02": 0,
+    "fp@0.05": 1,
+    "bg": 76
+   },
+   "Li.Fi (2022) (2022)": {
+    "rank": 41,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 1,
+    "fp@0.02": 1,
+    "fp@0.05": 6,
+    "bg": 77
+   },
+   "BuildFinance (2022) (2022)": {
+    "rank": 62,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 0,
+    "fp@0.05": 0,
+    "bg": 79
+   },
+   "Qubit Finance (2022) (2022)": {
+    "rank": 40,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 3,
+    "fp@0.02": 4,
+    "fp@0.05": 4,
+    "bg": 79
+   },
+   "bZxProtocol (2023) (2023)": {
+    "rank": 8,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": true,
+    "fp@0.01": 0,
+    "fp@0.02": 5,
+    "fp@0.05": 9,
+    "bg": 80
+   },
+   "WiseLending (2023) (2023)": {
+    "rank": 81,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 0,
+    "fp@0.05": 1,
+    "bg": 80
+   },
+   "EarningFram (2023) (2023)": {
+    "rank": 3,
+    "det@0.01": false,
+    "det@0.02": true,
+    "det@0.05": true,
+    "fp@0.01": 2,
+    "fp@0.02": 3,
+    "fp@0.05": 8,
+    "bg": 80
+   },
+   "EFVault (2023) (2023)": {
+    "rank": 53,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 2,
+    "fp@0.05": 3,
+    "bg": 80
+   },
+   "Dexible (2023) (2023)": {
+    "rank": 4,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 0,
+    "fp@0.05": 0,
+    "bg": 80
+   },
+   "Orion Protocol (2023) (2023)": {
+    "rank": 4,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 0,
+    "fp@0.05": 3,
+    "bg": 80
+   },
+   "MorphoBlue (2024) (2024)": {
+    "rank": 54,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 1,
+    "fp@0.02": 1,
+    "fp@0.05": 2,
+    "bg": 80
+   },
+   "Unverified (2025) (2025)": {
+    "rank": 80,
+    "det@0.01": false,
+    "det@0.02": false,
+    "det@0.05": false,
+    "fp@0.01": 0,
+    "fp@0.02": 1,
+    "fp@0.05": 3,
+    "bg": 80
+   }
+  },
+  "summary": {
+   "0.01": {
+    "detected": 2,
+    "of": 20,
+    "ci95": [
+     0.03,
+     0.3
+    ],
+    "fp_block_rate": 0.0056782334384858045
+   },
+   "0.02": {
+    "detected": 5,
+    "of": 20,
+    "ci95": [
+     0.11,
+     0.47
+    ],
+    "fp_block_rate": 0.017665615141955835
+   },
+   "0.05": {
+    "detected": 6,
+    "of": 20,
+    "ci95": [
+     0.15,
+     0.52
+    ],
+    "fp_block_rate": 0.04037854889589906
+   }
+  }
+ },
+ "block_level_baselines": {
+  "AV-PVD": {
+   "0.01": {
+    "detected": 1,
+    "fp_block_rate": 0.011875
+   },
+   "0.02": {
+    "detected": 2,
+    "fp_block_rate": 0.01875
+   },
+   "0.05": {
+    "detected": 2,
+    "fp_block_rate": 0.05125
+   }
+  },
+  "AV-PVD (adaptive depth)": {
+   "0.01": {
+    "detected": 2,
+    "fp_block_rate": 0.0075
+   },
+   "0.02": {
+    "detected": 2,
+    "fp_block_rate": 0.0125
+   },
+   "0.05": {
+    "detected": 6,
+    "fp_block_rate": 0.044375
+   }
+  },
+  "Gas z-score rule": {
+   "0.01": {
+    "detected": 1,
+    "fp_block_rate": 0.015625
+   },
+   "0.02": {
+    "detected": 1,
+    "fp_block_rate": 0.025625
+   },
+   "0.05": {
+    "detected": 2,
+    "fp_block_rate": 0.063125
+   }
+  },
+  "Call-depth rule": {
+   "0.01": {
+    "detected": 2,
+    "fp_block_rate": 0.00625
+   },
+   "0.02": {
+    "detected": 3,
+    "fp_block_rate": 0.0175
+   },
+   "0.05": {
+    "detected": 3,
+    "fp_block_rate": 0.03
+   }
+  },
+  "Value-entropy z-score rule": {
+   "0.01": {
+    "detected": 1,
+    "fp_block_rate": 0.01625
+   },
+   "0.02": {
+    "detected": 1,
+    "fp_block_rate": 0.021875
+   },
+   "0.05": {
+    "detected": 3,
+    "fp_block_rate": 0.05375
+   }
+  },
+  "Isolation Forest": {
+   "0.01": {
+    "detected": 0,
+    "fp_block_rate": 0.00125
+   },
+   "0.02": {
+    "detected": 0,
+    "fp_block_rate": 0.01875
+   },
+   "0.05": {
+    "detected": 4,
+    "fp_block_rate": 0.05375
+   }
+  },
+  "Call-trace reentrancy rule (ECF-style)": {
+   "0.01": {
+    "detected": 0,
+    "fp_block_rate": 0.00625
+   },
+   "0.02": {
+    "detected": 0,
+    "fp_block_rate": 0.0125
+   },
+   "0.05": {
+    "detected": 4,
+    "fp_block_rate": 0.038125
+   }
+  }
+ }
+}

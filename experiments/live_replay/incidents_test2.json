@@ -1,0 +1,122 @@
+[
+ {
+  "name": "GoodDollar (2023)",
+  "date": "20231216",
+  "tx": "0x726459a46839c915ee2fb3d8de7f986e3c7391c605b7a622112161a84c7384d0",
+  "block": 18802015,
+  "loss": "~$2M",
+  "split": "test2"
+ },
+ {
+  "name": "KyberSwap (2023)",
+  "date": "20231122",
+  "tx": "0x485e08dc2b6a4b3aeadcb89c3d18a37666dc7d9424961a2091d6b3696792f0f3",
+  "block": 18630392,
+  "loss": "~$48M",
+  "split": "test2"
+ },
+ {
+  "name": "Raft_fi (2023)",
+  "date": "20231110",
+  "tx": "0xfeedbf51b4e2338e38171f6e19501327294ab1907ab44cfd2d7e7336c975ace7",
+  "block": 18543486,
+  "loss": "~$3.2 M",
+  "split": "test2"
+ },
+ {
+  "name": "Hopelend (2023)",
+  "date": "20231018",
+  "tx": "0x1a7ee0a7efc70ed7429edef069a1dd001fbff378748d91f17ab1876dc6d10392",
+  "block": 18377042,
+  "loss": "~$825K",
+  "split": "test2"
+ },
+ {
+  "name": "Balancer (2023)",
+  "date": "20230827",
+  "tx": "0x2a027c8b915c3737942f512fc5d26fd15752d0332353b3059de771a35a606c2d",
+  "block": 18004652,
+  "loss": "~$2M",
+  "split": "test2"
+ },
+ {
+  "name": "ZunamiProtocol (2023)",
+  "date": "20230814",
+  "tx": "0x0788ba222970c7c68a738b0e08fb197e669e61f9b226ceec4cab9b85abe8cceb",
+  "block": 17908950,
+  "loss": "~$2M",
+  "split": "test2"
+ },
+ {
+  "name": "Curve (2023)",
+  "date": "20230730",
+  "tx": "0xa84aa065ce61dbb1eb50ab6ae67fc31a9da50dd2c74eefd561661bfce2f1620c",
+  "block": 17806056,
+  "loss": "~ $41M",
+  "split": "test2"
+ },
+ {
+  "name": "Conic Finance 02 (2023)",
+  "date": "20230722",
+  "tx": "0x37acd17a80a5f95728459bfea85cb2e1f64b4c75cf4a4c8dcb61964e26860882",
+  "block": 17743470,
+  "loss": "~$934K",
+  "split": "test2"
+ },
+ {
+  "name": "Conic Finance (2023)",
+  "date": "20230721",
+  "tx": "0x8b74995d1d61d3d7547575649136b8765acb22882960f0636941c44ec7bbe146",
+  "block": 17740955,
+  "loss": "~$3.25M",
+  "split": "test2"
+ },
+ {
+  "name": "Pawnfi (2023)",
+  "date": "20230617",
+  "tx": "0x8d3036371ccf27579d3cb3d4b4b71e99334cae8d7e8088247517ec640c7a59a5",
+  "block": 17496620,
+  "loss": "~$820K",
+  "split": "test2"
+ },
+ {
+  "name": "Sturdy Finance (2023)",
+  "date": "20230612",
+  "tx": "0xeb87ebc0a18aca7d2a9ffcabf61aa69c9e8d3c6efade9e2303f8857717fb9eb7",
+  "block": 17460610,
+  "loss": "~$800k",
+  "split": "test2"
+ },
+ {
+  "name": "yearnFinance (2023)",
+  "date": "20230413",
+  "tx": "0x055cec4fa4614836e54ea2e5cd3d14247ff3d61b85aa2a41f8cc876d131e0328",
+  "block": 17036775,
+  "loss": "$11.6M",
+  "split": "test2"
+ },
+ {
+  "name": "OnyxDAO (2024)",
+  "date": "20240926",
+  "tx": "0x46567c731c4f4f7e27c4ce591f0aebdeb2d9ae1038237a0134de7b13e63d8729",
+  "block": 20834658,
+  "loss": "4.1M VUSD, 7.35M XCN, 5K DAI, 0.23 WBTC,",
+  "split": "test2"
+ },
+ {
+  "name": "PrismaFi (2024)",
+  "date": "20240329",
+  "tx": "0x00c503b595946bccaea3d58025b5f9b3726177bbdc9674e634244135282116c7",
+  "block": 19532297,
+  "loss": "$~11M",
+  "split": "test2"
+ },
+ {
+  "name": "Roar (2025)",
+  "date": "20250416",
+  "tx": "0xab2097bb3ce666493d0f76179f7206926adc8cec4ba16e88aed30c202d70c661",
+  "block": 22278565,
+  "loss": "$777k",
+  "split": "test2"
+ }
+]

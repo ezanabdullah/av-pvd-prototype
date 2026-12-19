@@ -6,3 +6,5 @@ dist/
 build/
 .pytest_cache/
 .env
+experiments/live_replay/live_cache/
+experiments/live_replay/txfeat_cache/
