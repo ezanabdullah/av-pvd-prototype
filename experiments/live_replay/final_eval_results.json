@@ -1,0 +1,209 @@
+{
+ "tau": {
+  "0.01": 14.024901515167707,
+  "0.02": 12.121142288539364,
+  "0.05": 9.03001952853804
+ },
+ "per_incident": {
+  "GoodDollar (2023)": {
+   "exploit_score": 19.84588492152828,
+   "rank_among_bg_blocks": 1,
+   "det@0.01": true,
+   "det@0.02": true,
+   "det@0.05": true,
+   "fp_blocks@0.01": 0,
+   "fp_blocks@0.02": 2,
+   "fp_blocks@0.05": 8,
+   "bg_blocks": 80
+  },
+  "KyberSwap (2023)": {
+   "exploit_score": 20.088152833246568,
+   "rank_among_bg_blocks": 1,
+   "det@0.01": true,
+   "det@0.02": true,
+   "det@0.05": true,
+   "fp_blocks@0.01": 1,
+   "fp_blocks@0.02": 3,
+   "fp_blocks@0.05": 5,
+   "bg_blocks": 80
+  },
+  "Raft_fi (2023)": {
+   "exploit_score": 8.400223943320427,
+   "rank_among_bg_blocks": 6,
+   "det@0.01": false,
+   "det@0.02": false,
+   "det@0.05": false,
+   "fp_blocks@0.01": 2,
+   "fp_blocks@0.02": 4,
+   "fp_blocks@0.05": 5,
+   "bg_blocks": 80
+  },
+  "Hopelend (2023)": {
+   "exploit_score": 13.803323470757384,
+   "rank_among_bg_blocks": 4,
+   "det@0.01": false,
+   "det@0.02": true,
+   "det@0.05": true,
+   "fp_blocks@0.01": 3,
+   "fp_blocks@0.02": 4,
+   "fp_blocks@0.05": 8,
+   "bg_blocks": 80
+  },
+  "Balancer (2023)": {
+   "exploit_score": 12.886683187080578,
+   "rank_among_bg_blocks": 2,
+   "det@0.01": false,
+   "det@0.02": true,
+   "det@0.05": true,
+   "fp_blocks@0.01": 1,
+   "fp_blocks@0.02": 2,
+   "fp_blocks@0.05": 5,
+   "bg_blocks": 80
+  },
+  "ZunamiProtocol (2023)": {
+   "exploit_score": 4.997964507062122,
+   "rank_among_bg_blocks": 10,
+   "det@0.01": false,
+   "det@0.02": false,
+   "det@0.05": false,
+   "fp_blocks@0.01": 1,
+   "fp_blocks@0.02": 2,
+   "fp_blocks@0.05": 4,
+   "bg_blocks": 80
+  },
+  "Curve (2023)": {
+   "exploit_score": -2.0477063912226185,
+   "rank_among_bg_blocks": 49,
+   "det@0.01": false,
+   "det@0.02": false,
+   "det@0.05": false,
+   "fp_blocks@0.01": 1,
+   "fp_blocks@0.02": 2,
+   "fp_blocks@0.05": 7,
+   "bg_blocks": 80
+  },
+  "Conic Finance 02 (2023)": {
+   "exploit_score": 12.183961796450134,
+   "rank_among_bg_blocks": 1,
+   "det@0.01": false,
+   "det@0.02": true,
+   "det@0.05": true,
+   "fp_blocks@0.01": 0,
+   "fp_blocks@0.02": 0,
+   "fp_blocks@0.05": 0,
+   "bg_blocks": 80
+  },
+  "Conic Finance (2023)": {
+   "exploit_score": 30.092468284701326,
+   "rank_among_bg_blocks": 2,
+   "det@0.01": true,
+   "det@0.02": true,
+   "det@0.05": true,
+   "fp_blocks@0.01": 3,
+   "fp_blocks@0.02": 3,
+   "fp_blocks@0.05": 5,
+   "bg_blocks": 80
+  },
+  "Pawnfi (2023)": {
+   "exploit_score": 19.12823246950353,
+   "rank_among_bg_blocks": 1,
+   "det@0.01": true,
+   "det@0.02": true,
+   "det@0.05": true,
+   "fp_blocks@0.01": 0,
+   "fp_blocks@0.02": 0,
+   "fp_blocks@0.05": 1,
+   "bg_blocks": 80
+  },
+  "Sturdy Finance (2023)": {
+   "exploit_score": 29.083345840425906,
+   "rank_among_bg_blocks": 1,
+   "det@0.01": true,
+   "det@0.02": true,
+   "det@0.05": true,
+   "fp_blocks@0.01": 1,
+   "fp_blocks@0.02": 2,
+   "fp_blocks@0.05": 2,
+   "bg_blocks": 80
+  },
+  "yearnFinance (2023)": {
+   "exploit_score": 4.619499652846521,
+   "rank_among_bg_blocks": 16,
+   "det@0.01": false,
+   "det@0.02": false,
+   "det@0.05": false,
+   "fp_blocks@0.01": 0,
+   "fp_blocks@0.02": 1,
+   "fp_blocks@0.05": 3,
+   "bg_blocks": 80
+  },
+  "OnyxDAO (2024)": {
+   "exploit_score": 24.801423009774552,
+   "rank_among_bg_blocks": 1,
+   "det@0.01": true,
+   "det@0.02": true,
+   "det@0.05": true,
+   "fp_blocks@0.01": 0,
+   "fp_blocks@0.02": 2,
+   "fp_blocks@0.05": 4,
+   "bg_blocks": 80
+  },
+  "PrismaFi (2024)": {
+   "exploit_score": 14.922128756071352,
+   "rank_among_bg_blocks": 2,
+   "det@0.01": true,
+   "det@0.02": true,
+   "det@0.05": true,
+   "fp_blocks@0.01": 2,
+   "fp_blocks@0.02": 3,
+   "fp_blocks@0.05": 6,
+   "bg_blocks": 80
+  },
+  "Roar (2025)": {
+   "exploit_score": -7.1625706609465,
+   "rank_among_bg_blocks": 76,
+   "det@0.01": false,
+   "det@0.02": false,
+   "det@0.05": false,
+   "fp_blocks@0.01": 1,
+   "fp_blocks@0.02": 3,
+   "fp_blocks@0.05": 13,
+   "bg_blocks": 80
+  }
+ },
+ "summary": {
+  "0.01": {
+   "detected": 7,
+   "of": 15,
+   "ci95": [
+    0.24809225259746442,
+    0.6988336984894922
+   ],
+   "fp_block_rate": 0.013333333333333334,
+   "fp_blocks": 16,
+   "bg_blocks": 1200
+  },
+  "0.02": {
+   "detected": 10,
+   "of": 15,
+   "ci95": [
+    0.4171312515121298,
+    0.8482389930530875
+   ],
+   "fp_block_rate": 0.0275,
+   "fp_blocks": 33,
+   "bg_blocks": 1200
+  },
+  "0.05": {
+   "detected": 10,
+   "of": 15,
+   "ci95": [
+    0.4171312515121298,
+    0.8482389930530875
+   ],
+   "fp_block_rate": 0.06333333333333334,
+   "fp_blocks": 76,
+   "bg_blocks": 1200
+  }
+ }
+}

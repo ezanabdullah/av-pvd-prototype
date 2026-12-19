@@ -1,0 +1,100 @@
+{
+ "AV-PVD": {
+  "0.01": {
+   "detected": 2,
+   "fp_block_rate": 0.004166666666666667
+  },
+  "0.02": {
+   "detected": 2,
+   "fp_block_rate": 0.023333333333333334
+  },
+  "0.05": {
+   "detected": 4,
+   "fp_block_rate": 0.059166666666666666
+  }
+ },
+ "AV-PVD (adaptive depth)": {
+  "0.01": {
+   "detected": 0,
+   "fp_block_rate": 0.005833333333333334
+  },
+  "0.02": {
+   "detected": 0,
+   "fp_block_rate": 0.0125
+  },
+  "0.05": {
+   "detected": 10,
+   "fp_block_rate": 0.04666666666666667
+  }
+ },
+ "Gas z-score rule": {
+  "0.01": {
+   "detected": 4,
+   "fp_block_rate": 0.009166666666666667
+  },
+  "0.02": {
+   "detected": 7,
+   "fp_block_rate": 0.0325
+  },
+  "0.05": {
+   "detected": 10,
+   "fp_block_rate": 0.060833333333333336
+  }
+ },
+ "Call-depth rule": {
+  "0.01": {
+   "detected": 4,
+   "fp_block_rate": 0.014166666666666666
+  },
+  "0.02": {
+   "detected": 6,
+   "fp_block_rate": 0.0225
+  },
+  "0.05": {
+   "detected": 9,
+   "fp_block_rate": 0.07166666666666667
+  }
+ },
+ "Value-entropy z-score rule": {
+  "0.01": {
+   "detected": 1,
+   "fp_block_rate": 0.016666666666666666
+  },
+  "0.02": {
+   "detected": 2,
+   "fp_block_rate": 0.034166666666666665
+  },
+  "0.05": {
+   "detected": 2,
+   "fp_block_rate": 0.059166666666666666
+  }
+ },
+ "Isolation Forest": {
+  "0.01": {
+   "detected": 0,
+   "fp_block_rate": 0.0025
+  },
+  "0.02": {
+   "detected": 1,
+   "fp_block_rate": 0.0075
+  },
+  "0.05": {
+   "detected": 7,
+   "fp_block_rate": 0.0375
+  }
+ },
+ "Call-trace reentrancy rule (ECF-style)": {
+  "0.01": {
+   "detected": 2,
+   "fp_block_rate": 0.005833333333333334
+  },
+  "0.02": {
+   "detected": 3,
+   "fp_block_rate": 0.0075
+  },
+  "0.05": {
+   "detected": 5,
+   "fp_block_rate": 0.016666666666666666
+  }
+ }
+}
